@@ -7,7 +7,7 @@ Feel free to wish for everything that comes to your mind, it doesn't matter how 
 Edit the list to look like this...
 
     - [x] Example of a finished entry
-    - [] Example of a still to be implemented entry
+    - [ ] Example of a still to be implemented entry
 
 ... and it will turn into this.
 - [x] Example of a finished entry
